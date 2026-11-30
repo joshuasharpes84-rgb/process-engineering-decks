@@ -85,5 +85,6 @@ Each tool repo holds the calculator as a standalone page, a README written for b
 - [Pressure Vessel Cost vs. Diameter](https://github.com/joshuasharpes84-rgb/pressure-vessel-cost): ASME VIII-1 wall, MAWP/MAWT, material screen, itemized installation
 - [Cleaning Interval & Bundle Life](https://github.com/joshuasharpes84-rgb/hx-cleaning-interval): CaCO3-scaling cooler on TIC: valve-saturation trigger, cost-optimal interval, pitting-limited bundle life
 - [TEG Contactor Sizer](https://github.com/joshuasharpes84-rgb/teg-contactor-sizer): glycol dehydration contactor: packing vs. bubble-cap trays sized, costed and compared, with a datasheet
+- [Control Valve Selector](https://github.com/joshuasharpes84-rgb/control-valve-selector): ISA-75.01 sizing, cavitation/shutoff/class screens, performance ranking, vendor catalog match, data sheet
 
 For engineering study. Verify against current codes and standards before use in design.
