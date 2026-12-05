@@ -30,7 +30,7 @@ Presentations by **Joshua Sharpes, EIT** on equipment sizing and selection, heur
 | Cooling Towers | 11 | [decks/cooling-towers](decks/cooling-towers/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/cooling-towers/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Cooling-Towers.pptx) (132 MB) |
 | Corrosion | 41 | [decks/corrosion](decks/corrosion/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/corrosion/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Corrosion.pptx) (137 MB) |
 | Equilibria Approach Selection | 11 | [decks/eos-selection](decks/eos-selection/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/eos-selection/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Equilibria-Approach-Selection.pptx) (292 KB) |
-| Flow Meters | 11 | [decks/flow-meters](decks/flow-meters/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/flow-meters/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Flow-Meters.pptx) (219 MB) |
+| Flow Meters | 14 | [decks/flow-meters](decks/flow-meters/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/flow-meters/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Flow-Meters.pptx) (245 MB) |
 | Heat Exchanger Fouling | 13 | [decks/hx-fouling](decks/hx-fouling/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/hx-fouling/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Fouling-of-Heat-Exchangers.pptx) (285 MB) |
 | Heat Exchangers | 23 | [decks/heat-exchangers](decks/heat-exchangers/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/heat-exchangers/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Heat-Exchangers-Design-vs-Rating-vs-Simulation.pptx) (222 MB) |
 | Rules of Thumb | 43 | [decks/rules-of-thumb](decks/rules-of-thumb/) | [viewer](https://jsharpes-portfolio.netlify.app/slides/rules-of-thumb/) | [⇩ .pptx](https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Rules-of-Thumb.pptx) (2 MB) |
@@ -78,7 +78,7 @@ Each tool repo holds the calculator as a standalone page, a README written for b
 
 - [HEM Tailpipe Backpressure (API 521 §5.5.10)](https://github.com/joshuasharpes84-rgb/hem-tailpipe-backpressure): two-phase relief tailpipe built-up backpressure, omega method
 - [Centrifugal Pump Sizing](https://github.com/joshuasharpes84-rgb/centrifugal-pump-sizing): single-stage radial pump: speed, NPSH, impeller/collector geometry, curve, thrust
-- [Flow Meter Selector](https://github.com/joshuasharpes84-rgb/flow-meter-selector): rule-based ranking of 10 meter types from process conditions
+- [Flow Meter Selector](https://github.com/joshuasharpes84-rgb/flow-meter-selector): rule-based ranking of 12 meter types from process conditions
 - [Compressor Train Sizing](https://github.com/joshuasharpes84-rgb/compressor-train-sizing): type, efficiency, power, and cost-optimal stage count
 - [Reactor Scale-Up](https://github.com/joshuasharpes84-rgb/reactor-scale-up): jacketed / packed-bed PFR: which limit binds first
 - [EO Runaway Relief](https://github.com/joshuasharpes84-rgb/eo-runaway-relief): loss-of-mixing runaway in an EO ethoxylation reactor
