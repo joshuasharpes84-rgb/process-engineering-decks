@@ -3,7 +3,7 @@
 Corrosion fundamentals, localized corrosion, environmentally assisted cracking, high-temperature gaseous corrosion, and prevention by equipment type (Perry's 9th Ed.).
 
 - **View in browser:** https://jsharpes-portfolio.netlify.app/slides/corrosion/
-- **Download the .pptx (137 MB):** https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Corrosion.pptx
+- **Download the .pptx (173 MB):** https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Corrosion.pptx
 - **Author:** Joshua Sharpes, EIT (https://jsharpes-portfolio.netlify.app)
 - **Slides:** 41
 
@@ -33,7 +33,7 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 
 ### Slide 4: Fundamentals of Corrosion
 - ASTM Definition: deterioration of material (usually metal) due to chemical/electrochemical reaction with environment
-- Originally, Pure Metals are intentionally converted from crude minerals (ores) via smelting process;
+- Pure Metals are intentionally converted from crude minerals (ores) via smelting process;
   - Corrosion is thermodynamic reverse of this process, resulting in metal oxide product:
 - There are both liquid- and gas-phase corrosion mechanisms, gaseous being more exclusive to higher temperatures
 - Fundamentals of Corrosion
@@ -49,18 +49,20 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 
 ### Slide 6: Electrochemistry of Corrosion
 - Two reactions take place :
-  - Anodic Reaction (Oxidation): atoms loses electrons, ions carry away
-  - Cathodic Reaction (Reduction): metal loses electrons to electrolyte
+  - Anodic Reaction (Oxidation): atoms loses electrons, ions carried away into electrolyte
+  - Cathodic Reaction (Reduction): metal complex loses electrons to electrolyte
   - Third reaction takes place in the case of halide presence (Cl- )
 - Driving force of reaction is quantified by Grxn = -n*E*F
-  - Larger potential (E): greater reaction rate (when no oxide/coating layer)
+  - Larger potential (E): greater reaction rate
+    - (when no oxide/coating layer)
   - Question: why is G thermos driving force yet E is reaction rate?
 - Fundamentals of Corrosion
+- (Metal Complex contains multiple atoms)
 
-### Slide 7: Pourbaix Diagram: Corrosion vs Passivation Illustration
+### Slide 7: Corrosion vs Passivation Illustration (Pourbaix Diagram)
 - Plotting Potential (oxidizer concentration*) vs pH (process solution), we can visualize why acidic solutions leave metal more susceptible to corrosion:
 - Corrosion leaves metal without elections
-- Passivation forms solid oxide films
+- Passivation forms solid oxide films that interfere w/ election transport to electrolyte
 - *Oxidizer concentration is not only constituent of potential; but very impactful
 - These are for each ion within the metal; each ion has different behavior for at given pH, V.
 - Corrosion mechanisms usually involve only one ion of complex
@@ -73,8 +75,7 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 - For multiple electrochemical reactions (oxidation + reduction), corrosion rate, CR, is defined as
   - CR = (Ki * icorr  * EW)/ρ
     - where icorr = B/Rp,   (B=constant)
-  - Passivation increases resistance towards polarization, lowering corrosion current density
-- In effect,
+  - Passivation increases resistance, Rp,  towards polarization
 - Fundamentals of Corrosion
 
 ### Slide 9: Generalized vs Localized Corrosion
@@ -222,8 +223,8 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 ### Slide 29: Corrosion Prevention: Introduction + Strategies
 - Carbon Steel is the default material w/ exceptions:
   - Temperatures > 800F  Ni-alloys required
-  - Acids, molten salts, aqueous solutions are present
-- Corrosion of material-metal pairings can be found through numerous sources:
+  - Presence of Acids, molten salts, aqueous solutions
+  - Corrosion of material-metal pairings can be found through numerous sources:
 - Best strategies, in order:
   - Increase thickness of material (corrosion allowance)
   - Barriers Install: Clad/line the vulnerable material w/ resistant material
@@ -342,4 +343,7 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 - Corrosion Prevention: Cathodic Protection
 
 ### Slide 41: Anodic Protection
+- This technique involves manipulating the potential of the anode w/ external power source
+- This utilizes passivity phenomenon (Fig. 25.3) where the current density (~corrosion rate) falls off at certain electric potentials
+- Application of this technique are limited: rapid corrosion is possible at different current densities
 - Corrosion Prevention: Anodic Protection

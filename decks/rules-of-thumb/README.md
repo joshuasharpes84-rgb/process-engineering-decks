@@ -5,7 +5,7 @@ Cross-equipment heuristics: control valve authority, PSV relief scenarios, pump 
 - **View in browser:** https://jsharpes-portfolio.netlify.app/slides/rules-of-thumb/
 - **Download the .pptx (2 MB):** https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Rules-of-Thumb.pptx
 - **Author:** Joshua Sharpes, EIT (https://jsharpes-portfolio.netlify.app)
-- **Slides:** 43
+- **Slides:** 44
 
 ## How to use this file
 This is the slide-by-slide text of the deck, extracted so you (or your AI assistant) can search it, quote it, or ask questions about it without opening a large PowerPoint file. Figures, charts and equations drawn as images are not captured here; open the viewer or the .pptx for those. Narrated decks play their audio in PowerPoint Slide Show mode.
@@ -16,7 +16,8 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 - Joshua Sharpes
 
 ### Slide 2: Valve Authority
-- Control Valves should be contributing to 50-60% of system pressure drop to have adequate control of that fluid
+- Control Valves should be contributing to *50-60% of system pressure drop to have adequate control of that fluid
+- *Low dP, normal flow-control applications only; high pressure let down systems will see authority approach 100%
 
 ### Slide 3: Heat Exchanger Temperature Approach
 - Cooling Towers: Cooling water should experience anywhere from a 10-40F rise.
@@ -327,3 +328,12 @@ This is the slide-by-slide text of the deck, extracted so you (or your AI assist
 - Vibration Routes
 - Alignment Checks
 - Seal-support Checks
+
+### Slide 44: Valve Selection
+- Components of Valve are selected according to criteria:
+  - Body: dynamic-dependent:
+    - Gate/Ball to isolate
+    - Globe to throttle
+    - Check for backflow prevention
+  - Trim Characteristic: authority-dependent
+  - Fail Position: hazard-dependent

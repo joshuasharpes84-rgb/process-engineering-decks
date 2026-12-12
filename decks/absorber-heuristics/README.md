@@ -5,7 +5,7 @@ Trayed vs packed selection, flooding correlations, distributors, Kremser, Edmist
 - **View in browser:** https://jsharpes-portfolio.netlify.app/slides/absorber-heuristics/
 - **Download the .pptx (474 MB):** https://github.com/joshuasharpes84-rgb/process-engineering-decks/releases/download/decks-v1/Absorber-Heuristics.pptx
 - **Author:** Joshua Sharpes, EIT (https://jsharpes-portfolio.netlify.app)
-- **Slides:** 47
+- **Slides:** 49
 
 ## How to use this file
 This is the slide-by-slide text of the deck, extracted so you (or your AI assistant) can search it, quote it, or ask questions about it without opening a large PowerPoint file. Figures, charts and equations drawn as images are not captured here; open the viewer or the .pptx for those. Narrated decks play their audio in PowerPoint Slide Show mode.
@@ -147,7 +147,12 @@ Tower Retrofits (table 12 and fig 23)
     - More porous, lower pressure drop
 - ◂ Contents   ·   Absorber and Packing Selection   ·   #
 
-### Slide 14: Retrofitting/Installation Costs
+### Slide 14: Structured Packing Sizing Methodology
+- Background: dP is not usually the constraint for packing selection; flooding is. Knowing materials of construction, operating pressures  CapEX equations for both shell, packing can be set up. These are a function of packing parameters (ap , Fp  , X/Y )
+  - Denser packing is desirable (lowers HETP) but increases flooding potential, usually requiring larger vessel diameter ($)
+- Fp  is a function of ap  and angle (X/Y)  ap   + angle are core variables. Rearranging CapEX functions for these two variables, fitted equations can be derived. Minimizing this CapEX output (w/ +/-30% tolerance) will give indication of optimal packing size (and angle)
+
+### Slide 15: Retrofitting/Installation Costs
 - Example: A 30ft tower with  tray  packing swap would cost about $50k
 - Not shown are factors for labor, packing spacing, and removal.
 - Installation of Packing Material:
@@ -156,14 +161,14 @@ Tower Retrofits (table 12 and fig 23)
 - Random Packing is dumped into bed onto support, preferably with the use of a metal cone for more dense dispersion.
 - ◂ Contents   ·   Absorber and Packing Selection   ·   #
 
-### Slide 15: Absorber, Packing Selection Workflow
+### Slide 16: Absorber, Packing Selection Workflow
 - Finalize Rich Gas Feed Conditions
 - Select Solvent
 - Determine ∆Habsorption , Fouling, Foaming, and Corrosion Potential
 - Select Material of Construction
 - Select Absorber Type
 
-### Slide 16: Packing Hydraulics
+### Slide 17: Packing Hydraulics
 - Packing Checklist
 - Liquid Wetting Rates: Min & Max
 - Absorber Operation → Ensure Selected Packing is Appropriate
@@ -175,7 +180,7 @@ Tower Retrofits (table 12 and fig 23)
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 - Back to Table of Contents
 
-### Slide 17: Packing Checklist
+### Slide 18: Packing Checklist
 - Ensure following heuristics, shown in upcoming slides, are met:
   - Liquid Loading is between Minimum (MWR) and Maximum
   - Operating Range is established  Efficiency ensured
@@ -183,13 +188,13 @@ Tower Retrofits (table 12 and fig 23)
   - Packing height achieves required separation: connect with EQ and Rate Methods
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 18: Liquid Wetting Rates: Min & Max
+### Slide 19: Liquid Wetting Rates: Min & Max
 - Maximum is dependent on packing size:
 - Minimum is dependent on packing specific area, at:
   - Newer model incorporates surface material (use this if material of construction is listed):
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 19: Absorber Operation  Ensure Selected Packing is Appropriate
+### Slide 20: Absorber Operation  Ensure Selected Packing is Appropriate
 - Loading Point: lower dP vs Gas rate inflection point where gas begins to restrict liquid flow
 - Flood Point: upper dP vs Gas rate inflection point where gas entrains liquid flow
 - Loading Range is between loading and flood points
@@ -202,13 +207,13 @@ Tower Retrofits (table 12 and fig 23)
 - Capacity Factor vs Flow Parameter Graph
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 20: Why we typically operate within 60-80% of loading range…
+### Slide 21: Why we typically operate within 60-80% of loading range…
 - Flow Parameter, X
 - From previous slide:
 - Capacity Factor, Cs
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 21: Allowable Pressure Drop: Random Packing
+### Slide 22: Allowable Pressure Drop: Random Packing
 - Random Packing
   - For Standard Distillation, Allowable pressure drop is largely dependent on operating Pressure:
     - Medium Pressure: 0.40 – 0.60 in/ft
@@ -221,11 +226,11 @@ Tower Retrofits (table 12 and fig 23)
     - 0.3-0.5 in/ft, regardless of foaming
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 22: Predicting Flood Point with Pressure Drop (1st method)
+### Slide 23: Predicting Flood Point with Pressure Drop (1st method)
 - To determine the actual pressure drop, select constants from table:
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 23: Predicting Flood Point with Pressure Drop (2nd method)
+### Slide 24: Predicting Flood Point with Pressure Drop (2nd method)
   - In addition to the heuristics, following correlations should be used:
     - Pressure drop that usually results in flooding:
     - Gas Flow Rate  that usually results in flooding:
@@ -233,7 +238,7 @@ Tower Retrofits (table 12 and fig 23)
 - Despite identical notation, Packing Factor ≠ Flow Parameter
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 24: Packing Factors FP
+### Slide 25: Packing Factors FP
 - These quantify capacity and pressure drop of packing: lower is better
 - These can be found through either charts (predetermined by vendor, Table 9-26) or through characteristic equations:
 - Effective surface area of packing increases with settling and breakage during operation:
@@ -241,7 +246,7 @@ Tower Retrofits (table 12 and fig 23)
 - at  is the initial, manufactured surface area of the material
 - ◂ Contents   ·   Packing Hydraulics   ·   #
 
-### Slide 25: Tower Internals: Distribution and Support
+### Slide 26: Tower Internals: Distribution and Support
 - Liquid Distribution
 - Liquid Distributor Heuristics
 - Liquid Distributors: Drip Points
@@ -254,14 +259,14 @@ Tower Retrofits (table 12 and fig 23)
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 - Back to Table of Contents
 
-### Slide 26: Liquid Distribution
+### Slide 27: Liquid Distribution
 - A tower is not just packing/trays, devices are needed to ensure necessary irrigation of liquid throughout these contacting volumes:
   - Liquid Distributors: most important device in tower, required for any external liquid stream introduction
   - Liquid Collection Devices: necessary for change in tower diameter; rectifying section is often smaller than stripping section
   - Liquid Re-distributors: required for any separate section of packing
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 27: Liquid Distributor Heuristics
+### Slide 28: Liquid Distributor Heuristics
 - Liquid Distributors directly impact the efficiency of the packing
   - Poor distribution leads to flow maldistribution throughout tower
   - Maldistribution increases with bed depth as liquid begins to flow down tower walls
@@ -271,14 +276,14 @@ Tower Retrofits (table 12 and fig 23)
 - Distributor performance drops due to fouling, vapor presence, etc:
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 28: Liquid Distributors: Drip Points
+### Slide 29: Liquid Distributors: Drip Points
 - More drip points are required for Smaller Packing (component pieces) and Lower Liquid Load
 - Despite maldistribution tendencies, drip point concentration should be uniform even near tower wall
 - Vapor velocity should be kept low to avoid distributor entrainment:
               - Cf < 0.4 ft/sec
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 29: Liquid Distributor Types
+### Slide 30: Liquid Distributor Types
 - Pan Distributors (PAN): Riser tube distributors consisting of flat tray with equally spaced orifices; top and bottom
   - Best for clean liquids in towers 2-10 ft diameter of variable liquid rates
   - Prone to plugging, undesirable for high vapor rates
@@ -299,7 +304,7 @@ Tower Retrofits (table 12 and fig 23)
 - NTD: VND^
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 30: Liquid Distributor Type Selection
+### Slide 31: Liquid Distributor Type Selection
 - PAN: Pan
 - POH: Pipe Orifice Header
 - NTD: Notched Trough
@@ -307,7 +312,7 @@ Tower Retrofits (table 12 and fig 23)
 - VND: V-Notch Trough
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 31: Liquid Collectors
+### Slide 32: Liquid Collectors
 - 3 main types:
   - Deck: tight liquid seal but high pressure drop
   - Trough: moderate in both pressure drop and leakage, limited to larger towers
@@ -315,7 +320,7 @@ Tower Retrofits (table 12 and fig 23)
 - Collectors are not dependent on liquid rates
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 32: Support Plates
+### Slide 33: Support Plates
 - These suspend the packing beds in the tower
   - Weight is a function of packing, liquid volume, and operating pressure surge
     - Weight can limit the bed height (usually limited by flow maldistribution)
@@ -327,11 +332,11 @@ Tower Retrofits (table 12 and fig 23)
 - Risers 
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 33: Pressure Drop Across Packing Supports and Redistribution Plates
+### Slide 34: Pressure Drop Across Packing Supports and Redistribution Plates
 - Saddle packing is more prone to blockage than ring packing
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 34: Redistribution Heuristics
+### Slide 35: Redistribution Heuristics
 - Ideally, a single bed could be used throughout the height of the tower
   - Unfortunately, maldistribution is correlated with increasing bed depth, requiring collections and redistribution.
   - Liquid migrates towards tower walls as it flows down packing, especially prominent near entrance of vapor
@@ -343,7 +348,7 @@ Tower Retrofits (table 12 and fig 23)
     - Typical Max Packing Bed Height: 20 ft
 - ◂ Contents   ·   Tower Internals: Distribution and Support   ·   #
 
-### Slide 35: Design and Evaluation Methods
+### Slide 36: Design and Evaluation Methods
 - Absorption Feasibility Analysis
 - Design/Evaluation Methods (Most Used)
 - Selection of Design/Evaluation Method
@@ -358,13 +363,13 @@ Tower Retrofits (table 12 and fig 23)
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 - Back to Table of Contents
 
-### Slide 36: Absorption Feasibility Analysis
+### Slide 37: Absorption Feasibility Analysis
 - Perry’s section 14 mentions graphical method using operating lines and equilibrium data
   - Necessary for HTU/NTU
   - Recommended for EQ Methods
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 37: Design/Evaluation Methods (Most Used)
+### Slide 38: Design/Evaluation Methods (Most Used)
 - Equilibrium Methods (EQ)
   - Kremser Method
     - Assumes no heat of absorption; applicable for lean gases (<10 mol%)
@@ -383,34 +388,36 @@ Tower Retrofits (table 12 and fig 23)
 - All of these are shortcut methods
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 38: Selection of Design/Evaluation Method
+### Slide 39: Selection of Design/Evaluation Method
 - For hydrocarbons, choice of Kremser/Edmister comes down to heat of absorption significance which is correlated, although not defined, by the concentration of absorbate.
   - For optimization of multi-component hydrocarbon systems, the Smith-Brinkley method should be considered
 - For inorganic species, HTU/NTU method is best.
 - Method selection is independent of design vs performance evaluation intentions; the same equations are used, just rearranged
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 39: Method Classifications
+### Slide 40: Model Classifications
 - Kremser, Edmister, and HTU/NTU methods are undoubtably the most popular for absorption applications  these are all shortcut methods
 - Methods are classified according to their mathematical rigor and their equilibrium convergence
-  | MODEL EXAMPLES | Equilibrium  (ideal thermodynamics) | Rate-Based (non-ideal thermodynamics that account for mass transfer resistances |
+  | MODEL EXAMPLES | Equilibrium | Rate-Based (non-ideal thermodynamics that account for mass transfer resistances) |
   | Shortcut  (incomplete math) | Kremser, Edmister | HTU/NTU |
   | Rigorous (complete stage-by-stage math) | MESH, RadFrac | Maxwell-Stefan Rate Models |
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 40: Performance Evaluation: HTU/NTU
+### Slide 41: Model Selection Workflow
+
+### Slide 42: Performance Evaluation: HTU/NTU
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 41: Gas and Liquid Diffusivities
+### Slide 43: Gas and Liquid Diffusivities
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 42: Design: HTU/NTU Method
+### Slide 44: Design: HTU/NTU Method
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 43: Performance Evaluation: Kremser Method – Steps
+### Slide 45: Performance Evaluation: Kremser Method – Steps
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 44: Performance Evaluation: Edmister Method - Steps
+### Slide 46: Performance Evaluation: Edmister Method - Steps
 - Steps
 - Assume theoretical stages, operating temperature and pressure
 - For required component recovery, get absorption factor from figure 
@@ -427,7 +434,7 @@ Tower Retrofits (table 12 and fig 23)
 - Legend: Select value, extract value, calculate value
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 45: Performance Evaluation: HTU/NTU Method
+### Slide 47: Performance Evaluation: HTU/NTU Method
 - Mass balance around Initial section in terms of vapor concentration
   - gas compositions are easier to measure - gas chromatography, infrared (IR), non flashing, uniform composition, etc.
 - HOG : physical efficiency of the packing
@@ -442,10 +449,10 @@ Tower Retrofits (table 12 and fig 23)
 
 > Speaker notes: Sources (added 2026-10-26): Perry's 8th Table 5-24-C (Onda) and 5-24-D (Bravo-Fair); Perry's 9th Sec 14 HETP rules Eqs 14-156, 14-159, 14-161 (glycol x1.5, Strigle lambda). At 70 bar the Bravo-Fair effective area exceeds the dry area (a_e/a_p > 1), so it is out of range; Onda's wetted area lands within ~20% of Perry's rule. Detail: Glycol Dehydrator\Contactor Sizing\Contactor Sizing - Findings.md.
 
-### Slide 46: Kremser Method: Design
+### Slide 48: Kremser Method: Design
 - ◂ Contents   ·   Design and Evaluation Methods   ·   #
 
-### Slide 47: References
+### Slide 49: References
 - Mass Transfer Coefficient Correlations
   - Structured Packing:
     - Bravo, Fair, and Rocha correlation [Chem. Eng. Progr. 86(1), 19 (1990); Ind. Eng. Chem. Res. 35, 1660 (1996)]
